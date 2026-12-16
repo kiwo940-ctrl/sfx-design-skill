@@ -16,18 +16,6 @@ artificiel, répétitions identiques. Ce skill part des méthodes des bruiteurs 
 par geste, du frottement irrégulier, des aigus qui s'éteignent avant les graves, un même lieu pour tout
 le son, et jamais deux coups identiques.
 
-## Écouter
-
-| Son | Commande |
-|---|---|
-| [Explosion de sort de feu](exemples/explosion-feu.mp3) | `sfx.py explosion --taille 1.6 --feu 1` |
-| [Cheval au pas](exemples/cheval-pas.mp3) | `sfx.py sabots --duree 7` |
-| [Cheval au galop sur terre](exemples/cheval-galop.mp3) | `sfx.py sabots --allure galop --sol terre --duree 4` |
-| [Boule de feu qui passe](exemples/boule-de-feu.mp3) | `sfx.py whoosh --taille 3 --feu 1` |
-| [Pas dans la neige](exemples/pas-neige.mp3) | `sfx.py pas --sol neige` |
-| [Verre posé sur du bois](exemples/verre-sur-bois.mp3) | `sfx.py impact --matiere verre --sur bois` |
-| [Cristal ramassé](exemples/cristal.mp3) | `sfx.py ramassage --matiere verre` |
-
 ## Installer
 
 Il faut Python 3 et numpy.
